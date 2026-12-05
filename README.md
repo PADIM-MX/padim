@@ -1,3 +1,11 @@
+> ## ⚠️ PADIM está en rediseño
+>
+> Desde el 5 de diciembre de 2026 este repositorio está en pausa. El contenido de abajo corresponde a una versión anterior: **no describe el producto actual** y sus instrucciones de extracción de datos ya no forman parte de PADIM.
+>
+> No hay servicio en operación ni actualización de datos. La automatización diaria quedó desactivada.
+
+---
+
 # 🏠 PADIM — Protocolo Abierto de Datos Inmobiliarios de México
 
 **Versión 2.0.0** — Deja de perder 6 meses construyendo la misma infraestructura que todos los demás. Empieza a construir productos que tus clientes realmente necesitan.
